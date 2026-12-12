@@ -1,0 +1,17 @@
+CASE REPORT: Case 121  (CaseID AABT)
+
+RECORDED CLINICAL FINDINGS (dataset record)
+  HPV: Positive | Adequacy: Adequate | Transformation zone: Type 2
+  Swede score: 9
+  Provisional diagnosis: Type 2 transformation zone; high-grade squamous intraepithelial lesion (HSIL)
+  Histopathology: HSIL-CIN3
+
+AI-ASSISTED IMAGE FINDINGS (MedSAM, automatic)
+  Images analysed: 4
+  Segmented lesion covers 9.9% of the image on average (range 6.0-14.2%)
+  Largest segmented lesion: AABT3.jpg (14.2% of image)
+
+RECOMMENDATION (management recorded in the dataset for this case)
+  LLETZ (type 2 excision)
+
+Disclaimer: educational demo. The recommendation is the recorded value from the dataset, not model output, and not medical advice. Clinical decisions must be made by a qualified clinician.
